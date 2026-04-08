@@ -1,1 +1,3 @@
-# ujikom1-tiaranrr-607052430014
+Dokumentasi Ujikom 1 Jaringan Telekomunikasi
+
+- Konfigurasi Asterisk
